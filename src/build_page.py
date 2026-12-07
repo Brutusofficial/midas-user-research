@@ -155,6 +155,7 @@ def strings(L):
         "foot_p": ("Veri Bilimi (FinTech) Yüksek Lisans, University of Greenwich · Endüstri Mühendisi · İstanbul"
                    if tr else "MSc Data Science (FinTech), University of Greenwich · Industrial Engineer · Istanbul"),
         "b_code": "GitHub'da kod" if tr else "Code on GitHub",
+        "b_cv": "CV'mi aç (PDF)" if tr else "Open my CV (PDF)",
         "b_more": "Diğer çalışmalarım" if tr else "More of my work",
     }
 

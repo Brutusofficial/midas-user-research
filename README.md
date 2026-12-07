@@ -2,7 +2,8 @@
 
 An independent case study of what Midas users say in Google Play and App Store reviews, Android and iOS side by side, compared with Trading 212 (UK) and Robinhood (US).
 
-**Live page:** https://brutusofficial.github.io/midas-user-research/ (Turkish, with an English version)
+**Live page:** https://brutusofficial.github.io/midas-user-research/ (Turkish, with an English version)  
+**CV:** [Furkan_Emircan_Oztuna_CV.pdf](cv/Furkan_Emircan_Oztuna_CV.pdf)
 
 ## Key findings
 
