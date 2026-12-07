@@ -1,0 +1,303 @@
+{
+ "n_chain_removed": 554,
+ "counts": [
+  {
+   "app": "midas",
+   "platform": "Android",
+   "n": 7888
+  },
+  {
+   "app": "midas",
+   "platform": "iOS",
+   "n": 1640
+  },
+  {
+   "app": "robinhood",
+   "platform": "Android",
+   "n": 6000
+  },
+  {
+   "app": "robinhood",
+   "platform": "iOS",
+   "n": 1840
+  },
+  {
+   "app": "trading212",
+   "platform": "Android",
+   "n": 6000
+  },
+  {
+   "app": "trading212",
+   "platform": "iOS",
+   "n": 981
+  }
+ ],
+ "midas_platform": {
+  "Android": {
+   "n": 7418,
+   "avg": 3.68,
+   "neg_share": 0.274,
+   "reply_rate": 0.838,
+   "reply_median_h": 0.9
+  },
+  "iOS": {
+   "n": 1640,
+   "avg": 3.37,
+   "neg_share": 0.354,
+   "reply_rate": 0.752,
+   "reply_median_h": 46.9
+  }
+ },
+ "midas_window_start": "2022-05-23",
+ "ads_share": {
+  "2025Q1": 0.7,
+  "2025Q2": 0.5,
+  "2025Q3": 0.3,
+  "2025Q4": 1.1,
+  "2026Q1": 0.8,
+  "2026Q2": 2.2,
+  "2026Q3": 3.9,
+  "2026Q4": 4.1
+ },
+ "ads_avg_rating_2026": 1.68,
+ "non_ads_avg_rating_2026": 3.88,
+ "neg_share_periods": {
+  "2025-04..09": 13.5,
+  "2026-06..12": 27.5
+ },
+ "quarterly": {
+  "2022Q3": {
+   "Android": 3.93,
+   "iOS": 3.69
+  },
+  "2022Q4": {
+   "Android": 3.37,
+   "iOS": 3.49
+  },
+  "2023Q1": {
+   "Android": 3.62,
+   "iOS": 3.57
+  },
+  "2023Q2": {
+   "Android": 3.47,
+   "iOS": 3.16
+  },
+  "2023Q3": {
+   "Android": 2.93,
+   "iOS": 2.34
+  },
+  "2023Q4": {
+   "Android": 3.4,
+   "iOS": 2.84
+  },
+  "2024Q1": {
+   "Android": 3.67,
+   "iOS": 3.69
+  },
+  "2024Q2": {
+   "Android": 3.74,
+   "iOS": 3.36
+  },
+  "2024Q3": {
+   "Android": 3.56,
+   "iOS": 3.26
+  },
+  "2024Q4": {
+   "Android": 3.57,
+   "iOS": 3.0
+  },
+  "2025Q1": {
+   "Android": 3.63,
+   "iOS": 3.33
+  },
+  "2025Q2": {
+   "Android": 4.25,
+   "iOS": 3.9
+  },
+  "2025Q3": {
+   "Android": 4.27,
+   "iOS": 4.28
+  },
+  "2025Q4": {
+   "Android": 3.97,
+   "iOS": 3.87
+  },
+  "2026Q1": {
+   "Android": 3.9,
+   "iOS": 3.34
+  },
+  "2026Q2": {
+   "Android": 3.96,
+   "iOS": 3.76
+  },
+  "2026Q3": {
+   "Android": 3.76,
+   "iOS": 2.67
+  },
+  "2026Q4": {
+   "Android": 3.49,
+   "iOS": 2.38
+  }
+ },
+ "reply": [
+  {
+   "name": "Midas Android",
+   "app": "midas",
+   "plat": "Android",
+   "median_h": 0.9069444444444444,
+   "rate": 0.8375572930709086
+  },
+  {
+   "name": "Midas iOS",
+   "app": "midas",
+   "plat": "iOS",
+   "median_h": 46.86263888888889,
+   "rate": 0.7518292682926829
+  },
+  {
+   "name": "Robinhood Android",
+   "app": "robinhood",
+   "plat": "Android",
+   "median_h": 0.2747222222222222,
+   "rate": 0.784
+  },
+  {
+   "name": "Robinhood iOS",
+   "app": "robinhood",
+   "plat": "iOS",
+   "median_h": 35.46222222222222,
+   "rate": 0.7701086956521739
+  },
+  {
+   "name": "Trading 212 Android",
+   "app": "trading212",
+   "plat": "Android",
+   "median_h": 76.49291666666667,
+   "rate": 0.5623333333333334
+  }
+ ],
+ "themes_neg_2025_26": {
+  "midas": {
+   "bugs": 8.5,
+   "onboarding": 8.2,
+   "fees": 14.9,
+   "money_movement": 3.9,
+   "redesign": 7.8,
+   "support": 6.2,
+   "charts_data": 4.6,
+   "order_types": 2.4
+  },
+  "trading212": {
+   "bugs": 10.6,
+   "onboarding": 11.7,
+   "fees": 3.3,
+   "money_movement": 13.9,
+   "redesign": 21.7,
+   "support": 10.5,
+   "charts_data": 2.7,
+   "order_types": 2.5
+  },
+  "robinhood": {
+   "bugs": 11.7,
+   "onboarding": 7.5,
+   "fees": 6.8,
+   "money_movement": 15.8,
+   "redesign": 10.9,
+   "support": 16.3,
+   "charts_data": 2.2,
+   "order_types": 1.2
+  }
+ },
+ "neg_counts_2025_26": {
+  "midas": 995,
+  "robinhood": 1565,
+  "trading212": 1500
+ },
+ "crisis_weekly": {
+  "2026-08-09": {
+   "n": 49.0,
+   "avg": 3.86,
+   "ones": 12.0
+  },
+  "2026-08-16": {
+   "n": 43.0,
+   "avg": 3.93,
+   "ones": 7.0
+  },
+  "2026-08-23": {
+   "n": 64.0,
+   "avg": 4.09,
+   "ones": 12.0
+  },
+  "2026-08-30": {
+   "n": 49.0,
+   "avg": 3.67,
+   "ones": 13.0
+  },
+  "2026-09-06": {
+   "n": 55.0,
+   "avg": 3.82,
+   "ones": 13.0
+  },
+  "2026-09-13": {
+   "n": 37.0,
+   "avg": 3.46,
+   "ones": 11.0
+  },
+  "2026-09-20": {
+   "n": 66.0,
+   "avg": 1.91,
+   "ones": 48.0
+  },
+  "2026-09-27": {
+   "n": 57.0,
+   "avg": 3.11,
+   "ones": 25.0
+  },
+  "2026-10-04": {
+   "n": 37.0,
+   "avg": 3.24,
+   "ones": 14.0
+  },
+  "2026-10-11": {
+   "n": 27.0,
+   "avg": 3.33,
+   "ones": 9.0
+  },
+  "2026-10-18": {
+   "n": 35.0,
+   "avg": 3.37,
+   "ones": 12.0
+  },
+  "2026-10-25": {
+   "n": 22.0,
+   "avg": 3.5,
+   "ones": 5.0
+  },
+  "2026-11-01": {
+   "n": 21.0,
+   "avg": 3.14,
+   "ones": 8.0
+  },
+  "2026-11-08": {
+   "n": 27.0,
+   "avg": 3.37,
+   "ones": 10.0
+  },
+  "2026-11-15": {
+   "n": 18.0,
+   "avg": 3.89,
+   "ones": 3.0
+  },
+  "2026-11-22": {
+   "n": 34.0,
+   "avg": 2.88,
+   "ones": 15.0
+  },
+  "2026-11-29": {
+   "n": 15.0,
+   "avg": 2.67,
+   "ones": 6.0
+  }
+ }
+}

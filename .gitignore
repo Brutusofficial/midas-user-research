@@ -1,0 +1,6 @@
+data/
+src/data/
+__pycache__/
+.venv/
+*.pkl
+*.csv
